@@ -1,9 +1,7 @@
-
 let container1 =document.getElementById("select1");
 let container2 = document.getElementById("select2");
 let move = document.getElementById("move");
 let   back= document.getElementById("back");
-
 move.addEventListener("click",function(){
 for(let i = container1.options.length-1;i>=0;i--) {
 if (container1.options[i].selected){
